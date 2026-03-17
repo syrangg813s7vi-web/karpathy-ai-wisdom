@@ -1,0 +1,15 @@
+[book]
+authors = ["Andrej Karpathy (提炼整理)", "Claude AI (结构化)"]
+language = "zh"
+multilingual = false
+src = "src"
+title = "Karpathy AI Wisdom"
+description = "从第一性原理理解大语言模型 - 深度分析 Andrej Karpathy 的思想体系"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "coal"
+site-url = "/karpathy-ai-wisdom/"
